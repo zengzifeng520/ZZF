@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28 00:48:50",
+"generated_at": "2026-11-28 23:06:14",
 "urls": {
 "http://111.59.139.85:11888/tsfile/live/1203_1.m3u8?key=txiptv": {
 "grade": "A",
@@ -152,12 +152,12 @@
 "at": "2026-10-27"
 },
 "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "B",
+"why": "丢帧24%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.149,
+"drop": 0.241,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -182,22 +182,22 @@
 "at": "2026-10-27"
 },
 "http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "B",
+"why": "丢帧17%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.149,
+"drop": 0.17,
 "by": "actions",
 "at": "2026-11-28"
 },
 "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "B",
+"why": "丢帧17%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.149,
+"drop": 0.17,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -269,7 +269,7 @@
 "res": "1280x720",
 "drop": 0.005,
 "by": "actions",
-"at": "2026-11-20"
+"at": "2026-11-28"
 },
 "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8": {
 "grade": "C",
@@ -279,7 +279,7 @@
 "res": "1280x720",
 "drop": 0.005,
 "by": "actions",
-"at": "2026-11-20"
+"at": "2026-11-28"
 },
 "http://111.59.139.85:11888/tsfile/live/1208_1.m3u8?key=txiptv": {
 "grade": "A",
@@ -299,7 +299,7 @@
 "res": "1280x720",
 "drop": 0.005,
 "by": "actions",
-"at": "2026-11-20"
+"at": "2026-11-28"
 },
 "http://61.221.215.25:8800/hls/48/index.m3u8": {
 "grade": "A",
@@ -457,7 +457,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -467,7 +467,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.01,
+"drop": 0.018,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -507,7 +507,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "720x400",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -552,12 +552,12 @@
 "at": "2026-11-28"
 },
 "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8": {
-"grade": "B",
-"why": "丢帧25%",
+"grade": "A",
+"why": "",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.25,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -597,7 +597,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.007,
+"drop": 0.016,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -607,7 +607,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -646,7 +646,7 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "1280x720",
+"res": "1920x1080",
 "drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
@@ -667,7 +667,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -707,7 +707,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -767,7 +767,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1024x576",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -837,7 +837,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -857,7 +857,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -867,7 +867,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "426x240",
-"drop": 0.017,
+"drop": 0.033,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -897,7 +897,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "426x240",
-"drop": 0.033,
+"drop": 0.017,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -907,7 +907,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -917,7 +917,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -927,7 +927,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -947,7 +947,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -957,7 +957,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -967,7 +967,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1024x576",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1007,7 +1007,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1017,7 +1017,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1037,7 +1037,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1087,7 +1087,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1127,7 +1127,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1157,7 +1157,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1267,7 +1267,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1277,7 +1277,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "640x360",
-"drop": 0.02,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1297,7 +1297,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.03,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1412,14 +1412,14 @@
 "at": "2026-11-18"
 },
 "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.007,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8": {
 "grade": "A",
@@ -1567,7 +1567,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.025,
+"drop": 0.03,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1577,7 +1577,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.005,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1697,7 +1697,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.005,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1717,7 +1717,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.005,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1767,7 +1767,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "854x480",
-"drop": 0.032,
+"drop": 0.024,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1817,7 +1817,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1867,7 +1867,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.02,
+"drop": 0.03,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1947,7 +1947,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.01,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -1977,7 +1977,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2226,8 +2226,8 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "320x180",
-"drop": 0.02,
+"res": "264x180",
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2502,14 +2502,14 @@
 "at": "2026-11-28"
 },
 "https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.01,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8": {
 "grade": "A",
@@ -2536,7 +2536,7 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "1280x720",
+"res": "640x360",
 "drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
@@ -2587,7 +2587,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.074,
+"drop": 0.066,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2607,7 +2607,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.074,
+"drop": 0.066,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2673,11 +2673,11 @@
 },
 "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8": {
 "grade": "B",
-"why": "丢帧19%",
+"why": "丢帧20%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.19,
+"drop": 0.2,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2703,11 +2703,11 @@
 },
 "https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8": {
 "grade": "B",
-"why": "丢帧17%",
+"why": "丢帧15%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.17,
+"drop": 0.15,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2752,14 +2752,14 @@
 "at": "2026-11-28"
 },
 "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8": {
-"grade": "C",
-"why": "丢帧73%",
+"grade": "A",
+"why": "",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.733,
+"drop": 0.028,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8": {
 "grade": "A",
@@ -2782,12 +2782,12 @@
 "at": "2026-11-26"
 },
 "http://45.70.201.81:8000/play/a010/index.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "C",
+"why": "丢帧32%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.066,
+"drop": 0.324,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -2842,14 +2842,14 @@
 "at": "2026-11-28"
 },
 "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8": {
-"grade": "C",
-"why": "丢帧70%",
+"grade": "A",
+"why": "",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.7,
+"drop": 0.007,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8": {
 "grade": "A",
@@ -2862,14 +2862,14 @@
 "at": "2026-11-28"
 },
 "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8": {
-"grade": "C",
-"why": "丢帧83%",
+"grade": "D",
+"why": "拉不起来",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.829,
+"drop": 1.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8": {
 "grade": "A",
@@ -2917,7 +2917,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "426x240",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3187,7 +3187,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "640x360",
-"drop": 0.0,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3297,7 +3297,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.017,
+"drop": 0.025,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3317,7 +3317,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "640x360",
-"drop": 0.0,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3327,7 +3327,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "640x360",
-"drop": 0.0,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3357,7 +3357,7 @@
 "vcodec": "h264",
 "acodec": "mp3",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3407,7 +3407,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "768x432",
-"drop": 0.024,
+"drop": 0.049,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3447,7 +3447,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "768x432",
-"drop": 0.032,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3467,7 +3467,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "768x432",
-"drop": 0.024,
+"drop": 0.007,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3507,7 +3507,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "768x432",
-"drop": 0.007,
+"drop": 0.024,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3517,7 +3517,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "768x432",
-"drop": 0.024,
+"drop": 0.041,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3527,7 +3527,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "768x432",
-"drop": 0.024,
+"drop": 0.016,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3537,7 +3537,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "640x360",
-"drop": 0.024,
+"drop": 0.016,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3687,7 +3687,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3727,7 +3727,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3767,7 +3767,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3777,7 +3777,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.05,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3817,7 +3817,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3837,7 +3837,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3847,7 +3847,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -3877,7 +3877,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.11,
+"drop": 0.12,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4087,7 +4087,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4197,7 +4197,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4307,7 +4307,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4397,7 +4397,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.005,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4409,7 +4409,7 @@
 "res": "",
 "drop": 1.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8": {
 "grade": "A",
@@ -4457,7 +4457,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4562,14 +4562,14 @@
 "at": "2026-11-18"
 },
 "https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8": {
 "grade": "D",
@@ -4697,7 +4697,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4757,7 +4757,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.03,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4767,7 +4767,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.03,
+"drop": 0.04,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4837,7 +4837,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4897,7 +4897,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "852x480",
-"drop": 0.02,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -4997,7 +4997,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.025,
+"drop": 0.017,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5007,7 +5007,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.016,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5067,7 +5067,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5077,7 +5077,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5097,7 +5097,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.025,
+"drop": 0.017,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5207,7 +5207,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.017,
+"drop": 0.025,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5272,12 +5272,12 @@
 "at": "2026-11-18"
 },
 "http://200.194.238.229:8383/live/primer/playlist.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "C",
+"why": "丢帧41%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.1,
+"drop": 0.408,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5297,7 +5297,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5307,7 +5307,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5337,7 +5337,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5347,17 +5347,17 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
 "http://187.245.231.226:8000/play/a0uz/index.m3u8": {
 "grade": "B",
-"why": "丢帧22%",
+"why": "丢帧17%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.217,
+"drop": 0.167,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5419,7 +5419,7 @@
 "res": "",
 "drop": 1.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8": {
 "grade": "D",
@@ -5487,7 +5487,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5527,7 +5527,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.003,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5607,7 +5607,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5697,7 +5697,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.03,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5776,8 +5776,8 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "852x480",
-"drop": 0.0,
+"res": "640x360",
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5787,7 +5787,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5827,7 +5827,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -5836,7 +5836,7 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "1280x720",
+"res": "1920x1080",
 "drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
@@ -5896,7 +5896,7 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "1280x720",
+"res": "1920x1080",
 "drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
@@ -5996,18 +5996,18 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "640x360",
+"res": "1280x720",
 "drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
 "https://livecdn.live247stream.com/isaac/tv/playlist.m3u8": {
-"grade": "A",
-"why": "",
-"vcodec": "h264",
-"acodec": "aac",
-"res": "1280x720",
-"drop": 0.0,
+"grade": "D",
+"why": "拉不起来",
+"vcodec": "",
+"acodec": "",
+"res": "",
+"drop": 1.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6037,7 +6037,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.04,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6047,7 +6047,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6122,14 +6122,14 @@
 "at": "2026-11-18"
 },
 "http://alvetv.com/moviebanglatv/8080/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1280x720",
+"drop": 0.03,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8": {
 "grade": "D",
@@ -6217,7 +6217,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.02,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6227,7 +6227,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.02,
+"drop": 0.04,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6237,17 +6237,17 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "D",
+"why": "拉不起来",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.96,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6257,7 +6257,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.04,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6272,14 +6272,14 @@
 "at": "2026-11-28"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://dash2.antik.sk/live/test_espresso/playlist.m3u8": {
 "grade": "A",
@@ -6346,8 +6346,8 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "720x576",
-"drop": 0.05,
+"res": "1920x1080",
+"drop": 0.04,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6357,19 +6357,19 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.02,
+"drop": 0.03,
 "by": "actions",
 "at": "2026-11-28"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://stream.ntktv.ua/s/ntk/ntk.m3u8": {
 "grade": "C",
@@ -6402,32 +6402,32 @@
 "at": "2026-11-28"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
-"by": "actions",
-"at": "2026-11-17"
-},
-"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
-"by": "actions",
-"at": "2026-11-17"
-},
-"https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8": {
 "grade": "A",
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
 "drop": 0.0,
+"by": "actions",
+"at": "2026-11-28"
+},
+"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8": {
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.0,
+"by": "actions",
+"at": "2026-11-28"
+},
+"https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8": {
+"grade": "D",
+"why": "拉不起来",
+"vcodec": "",
+"acodec": "",
+"res": "",
+"drop": 1.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6442,14 +6442,14 @@
 "at": "2026-11-28"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8": {
 "grade": "A",
@@ -6477,7 +6477,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6497,7 +6497,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.1,
+"drop": 0.13,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6587,7 +6587,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.025,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6622,14 +6622,14 @@
 "at": "2026-11-18"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1920x1080",
+"drop": 0.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8": {
 "grade": "A",
@@ -6647,7 +6647,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6657,7 +6657,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.03,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6717,7 +6717,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6737,7 +6737,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6747,7 +6747,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6757,7 +6757,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6817,7 +6817,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6837,19 +6837,19 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
 "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "1280x720",
+"drop": 0.007,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8": {
 "grade": "A",
@@ -6887,7 +6887,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -6937,7 +6937,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7027,7 +7027,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.007,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7037,7 +7037,7 @@
 "vcodec": "h264",
 "acodec": "mp3",
 "res": "1920x1080",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7087,7 +7087,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7112,12 +7112,12 @@
 "at": "2026-11-18"
 },
 "http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "B",
+"why": "丢帧27%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.041,
+"drop": 0.274,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7182,12 +7182,12 @@
 "at": "2026-11-28"
 },
 "https://canal.mediaserver.com.co/live/oracionconson.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "B",
+"why": "丢帧19%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.187,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7287,7 +7287,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7317,7 +7317,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7397,7 +7397,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "640x360",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7547,7 +7547,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7607,7 +7607,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7647,7 +7647,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7707,7 +7707,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.008,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7747,7 +7747,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.02,
+"drop": 0.015,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7817,7 +7817,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.03,
+"drop": 0.015,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7857,7 +7857,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.015,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7893,11 +7893,11 @@
 },
 "https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8": {
 "grade": "B",
-"why": "丢帧21%",
+"why": "丢帧22%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.208,
+"drop": 0.225,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7917,7 +7917,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.03,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -7952,14 +7952,14 @@
 "at": "2026-11-22"
 },
 "https://stream2.kanald.ro/iphone/knd2-live.m3u8": {
-"grade": "D",
-"why": "拉不起来",
-"vcodec": "",
-"acodec": "",
-"res": "",
-"drop": 1.0,
+"grade": "A",
+"why": "",
+"vcodec": "h264",
+"acodec": "aac",
+"res": "480x384",
+"drop": 0.02,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://jobtvserver.eu/hls/stream.m3u8": {
 "grade": "C",
@@ -7997,7 +7997,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8007,7 +8007,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.02,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8052,14 +8052,14 @@
 "at": "2026-11-28"
 },
 "https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8": {
-"grade": "C",
-"why": "丢帧50%",
+"grade": "A",
+"why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "854x480",
-"drop": 0.5,
+"res": "1280x720",
+"drop": 0.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "http://iptv.rtv-ooe.at/stream.m3u8": {
 "grade": "A",
@@ -8067,7 +8067,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.005,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8107,7 +8107,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8137,7 +8137,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.005,
+"drop": 0.035,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8157,7 +8157,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.02,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8247,7 +8247,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8257,7 +8257,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "720x480",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8287,7 +8287,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8327,7 +8327,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8397,7 +8397,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "428x240",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8417,7 +8417,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8437,7 +8437,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.025,
+"drop": 0.02,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8549,7 +8549,7 @@
 "res": "",
 "drop": 1.0,
 "by": "actions",
-"at": "2026-11-17"
+"at": "2026-11-28"
 },
 "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8": {
 "grade": "A",
@@ -8566,8 +8566,8 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "640x360",
-"drop": 0.01,
+"res": "854x480",
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8617,7 +8617,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "320x240",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8787,7 +8787,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1280x720",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8817,7 +8817,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "426x240",
-"drop": 0.0,
+"drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8826,7 +8826,7 @@
 "why": "",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "426x240",
+"res": "640x360",
 "drop": 0.01,
 "by": "actions",
 "at": "2026-11-28"
@@ -8853,11 +8853,11 @@
 },
 "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8": {
 "grade": "B",
-"why": "丢帧16%",
+"why": "丢帧22%",
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.16,
+"drop": 0.22,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -8947,7 +8947,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.0,
+"drop": 0.008,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -9012,12 +9012,12 @@
 "at": "2026-11-27"
 },
 "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8": {
-"grade": "A",
-"why": "",
+"grade": "C",
+"why": "丢帧68%",
 "vcodec": "h264",
 "acodec": "aac",
-"res": "640x360",
-"drop": 0.005,
+"res": "1920x1080",
+"drop": 0.675,
 "by": "actions",
 "at": "2026-11-28"
 },
@@ -9087,7 +9087,7 @@
 "vcodec": "h264",
 "acodec": "aac",
 "res": "1920x1080",
-"drop": 0.01,
+"drop": 0.0,
 "by": "actions",
 "at": "2026-11-28"
 },
