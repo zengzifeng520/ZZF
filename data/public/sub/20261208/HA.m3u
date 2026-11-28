@@ -217,13 +217,13 @@ http://125.44.255.106:4000/rtp/225.1.4.120:1149
 http://125.46.134.223:4000/rtp/225.1.4.120:1149
 #EXTINF:-1 tvg-name="河南乡村" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png" group-title="地方频道",河南乡村
 http://www.siyao.xin:4000/rtp/225.1.4.120:1149
-#EXTINF:-1 tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
+#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
 http://125.42.200.39:9999/rtp/225.1.4.58:1087
-#EXTINF:-1 tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
+#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
 http://125.44.255.106:4000/rtp/225.1.4.58:1087
-#EXTINF:-1 tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
+#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
 http://125.46.134.223:4000/rtp/225.1.4.58:1087
-#EXTINF:-1 tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
+#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" group-title="地方频道",河南公共
 http://www.siyao.xin:4000/rtp/225.1.4.58:1087
 #EXTINF:-1 tvg-name="河南国际" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="地方频道",河南国际
 http://125.42.200.39:9999/rtp/225.1.4.102:1131
@@ -233,13 +233,13 @@ http://125.44.255.106:4000/rtp/225.1.4.102:1131
 http://125.46.134.223:4000/rtp/225.1.4.102:1131
 #EXTINF:-1 tvg-name="河南国际" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="地方频道",河南国际
 http://www.siyao.xin:4000/rtp/225.1.4.102:1131
-#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
+#EXTINF:-1 tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
 http://125.42.200.39:9999/rtp/225.1.4.56:1085
-#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
+#EXTINF:-1 tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
 http://125.44.255.106:4000/rtp/225.1.4.56:1085
-#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
+#EXTINF:-1 tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
 http://125.46.134.223:4000/rtp/225.1.4.56:1085
-#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
+#EXTINF:-1 tvg-name="河南新闻" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="地方频道",河南新闻
 http://www.siyao.xin:4000/rtp/225.1.4.56:1085
 #EXTINF:-1 tvg-name="河南欢腾购物" tvg-logo="https://zzf.new.tg/data/logos/57732b923cd9.png" group-title="地方频道",河南欢腾购物
 http://125.42.200.39:9999/rtp/225.1.4.57:1086

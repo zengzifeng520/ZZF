@@ -1411,19 +1411,19 @@ http://183.16.200.23:55555/udp/239.77.0.201:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.0.195:5146
 #EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="地方频道",江门综合
 http://rfx2025.shunderen.top:2345/udp/239.77.0.201:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://113.78.253.39:4000/udp/239.253.43.216:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://113.78.253.39:4000/udp/239.253.43.214:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://14.127.213.91:4022/udp/239.253.43.214:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://183.16.200.23:55555/udp/239.253.43.216:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://183.16.200.23:55555/udp/239.253.43.214:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://rfx2025.shunderen.top:2345/udp/239.253.43.216:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
+#EXTINF:-1 tvg-name="河源公共" tvg-logo="https://www.tvchinese.net/uploads/tv/heyuan.jpg" group-title="地方频道",河源公共
 http://rfx2025.shunderen.top:2345/udp/239.253.43.214:5146
 #EXTINF:-1 tvg-name="河源生活" group-title="地方频道",河源生活
 http://14.127.213.91:4022/rtp/239.253.43.214:5146
