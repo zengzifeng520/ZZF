@@ -469,17 +469,17 @@ http://121.29.98.145:9999/rtp/239.253.92.172:6002
 http://111.226.232.28:10010/rtp/239.254.200.27:6000
 #EXTINF:-1 tvg-name="睛彩河北" tvg-logo="https://zzf.new.tg/data/logos/5ac3089eebbe.png" group-title="地方频道",睛彩河北
 http://121.29.98.145:9999/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="石家庄娱乐" tvg-logo="https://zzf.new.tg/data/logos/5dab6f9cfe26.png" group-title="地方频道",石家庄娱乐
+#EXTINF:-1 tvg-id="石家庄娱乐" tvg-name="石家庄娱乐" tvg-logo="https://zzf.new.tg/data/logos/5dab6f9cfe26.png" group-title="地方频道",石家庄娱乐
 http://111.226.232.28:10010/rtp/239.254.200.29:6000
-#EXTINF:-1 tvg-name="石家庄娱乐" tvg-logo="https://zzf.new.tg/data/logos/5dab6f9cfe26.png" group-title="地方频道",石家庄娱乐
+#EXTINF:-1 tvg-id="石家庄娱乐" tvg-name="石家庄娱乐" tvg-logo="https://zzf.new.tg/data/logos/5dab6f9cfe26.png" group-title="地方频道",石家庄娱乐
 http://121.29.98.145:9999/rtp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="地方频道",石家庄新闻综合
+#EXTINF:-1 tvg-id="石家庄新闻综合" tvg-name="石家庄新闻综合" group-title="地方频道",石家庄新闻综合
 http://111.226.232.28:10010/rtp/239.254.200.157:6000
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="地方频道",石家庄新闻综合
+#EXTINF:-1 tvg-id="石家庄新闻综合" tvg-name="石家庄新闻综合" group-title="地方频道",石家庄新闻综合
 http://121.29.98.145:9999/rtp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="石家庄生活" tvg-logo="https://zzf.new.tg/data/logos/d08ff5ec29e2.png" group-title="地方频道",石家庄生活
+#EXTINF:-1 tvg-id="石家庄生活" tvg-name="石家庄生活" tvg-logo="https://zzf.new.tg/data/logos/d08ff5ec29e2.png" group-title="地方频道",石家庄生活
 http://111.226.232.28:10010/rtp/239.254.200.30:6000
-#EXTINF:-1 tvg-name="石家庄生活" tvg-logo="https://zzf.new.tg/data/logos/d08ff5ec29e2.png" group-title="地方频道",石家庄生活
+#EXTINF:-1 tvg-id="石家庄生活" tvg-name="石家庄生活" tvg-logo="https://zzf.new.tg/data/logos/d08ff5ec29e2.png" group-title="地方频道",石家庄生活
 http://121.29.98.145:9999/rtp/239.253.92.94:8121
 #EXTINF:-1 tvg-name="石家庄都市" tvg-logo="https://zzf.new.tg/data/logos/9d4c146ae8ae.png" group-title="地方频道",石家庄都市
 http://111.226.232.28:10010/rtp/239.254.200.31:6000
