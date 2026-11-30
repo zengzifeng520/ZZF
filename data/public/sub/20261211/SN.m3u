@@ -11,11 +11,11 @@ http://222.90.21.30:9901/rtp/239.111.205.34:5140
 http://222.90.21.30:9901/rtp/239.110.205.80:7956
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNjilu.png" group-title="央视频道",CGTN纪录
 http://222.90.21.30:9901/rtp/239.111.205.85:5140
-#EXTINF:-1 tvg-name="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNxbyy.png" group-title="央视频道",CGTN西语
+#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNxbyy.png" group-title="央视频道",CGTN西语
 http://222.90.21.30:9901/rtp/239.111.205.33:5140
-#EXTINF:-1 tvg-name="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNxbyy.png" group-title="央视频道",CGTN西语
+#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNxbyy.png" group-title="央视频道",CGTN西语
 http://222.90.21.30:9901/rtp/239.110.205.79:7960
-#EXTINF:-1 tvg-name="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNalby.png" group-title="央视频道",CGTN阿语
+#EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNalby.png" group-title="央视频道",CGTN阿语
 http://222.90.21.30:9901/rtp/239.111.205.86:5140
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",农林卫视
 http://222.90.21.30:9901/rtp/239.110.205.88:7924
@@ -151,9 +151,9 @@ http://222.90.21.30:9901/rtp/239.111.205.27:5140
 http://222.90.21.30:9901/rtp/239.109.205.130:8976
 #EXTINF:-1 tvg-name="西安综合" tvg-logo="https://zzf.new.tg/data/logos/c76f15a688a2.png" group-title="地方频道",西安综合
 http://222.90.21.30:9901/rtp/239.111.205.242:5140
-#EXTINF:-1 tvg-id="西安都市" tvg-name="西安都市" tvg-logo="https://zzf.new.tg/data/logos/fe68645e5e84.png" group-title="地方频道",西安都市
+#EXTINF:-1 tvg-name="西安都市" tvg-logo="https://zzf.new.tg/data/logos/fe68645e5e84.png" group-title="地方频道",西安都市
 http://222.90.21.30:9901/rtp/239.109.205.131:8984
-#EXTINF:-1 tvg-id="西安都市" tvg-name="西安都市" tvg-logo="https://zzf.new.tg/data/logos/fe68645e5e84.png" group-title="地方频道",西安都市
+#EXTINF:-1 tvg-name="西安都市" tvg-logo="https://zzf.new.tg/data/logos/fe68645e5e84.png" group-title="地方频道",西安都市
 http://222.90.21.30:9901/rtp/239.111.205.243:5140
 #EXTINF:-1 tvg-name="陕西乐家购物" tvg-logo="https://zzf.new.tg/data/logos/2733cffc4f43.png" group-title="地方频道",陕西乐家购物
 http://222.90.21.30:9901/rtp/239.109.205.7:9160
