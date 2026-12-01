@@ -115,9 +115,9 @@ http://124.66.96.69:5105/rtp/239.254.96.99:8764
 http://60.13.87.102:5105/rtp/239.254.96.99:8764
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTN.png" group-title="央视频道",CGTN
 http://124.66.96.69:5105/rtp/239.254.96.16:7112
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNjilu.png" group-title="央视频道",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNjilu.png" group-title="央视频道",CGTN纪录
 http://124.66.96.69:5105/rtp/239.254.96.58:7448
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNjilu.png" group-title="央视频道",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CGTNjilu.png" group-title="央视频道",CGTN纪录
 http://60.13.87.102:5105/rtp/239.254.96.58:7448
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
 http://124.66.96.69:5105/rtp/239.254.96.184:7158
@@ -329,9 +329,9 @@ http://60.13.87.102:5105/rtp/239.254.96.136:8070
 http://124.66.96.69:5105/rtp/239.254.96.137:8078
 #EXTINF:-1 tvg-name="古装剧场" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CIBN%E5%8F%A4%E8%A3%85%E5%89%A7%E5%9C%BA.png" group-title="影视频道",古装剧场
 http://60.13.87.102:5105/rtp/239.254.96.137:8078
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿频道",卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿频道",卡酷少儿
 http://124.66.96.69:5105/rtp/239.254.96.69:7536
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿频道",卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿频道",卡酷少儿
 http://60.13.87.102:5105/rtp/239.254.96.69:7536
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="纪实频道",金鹰纪实
 http://124.66.96.69:5105/rtp/239.254.96.154:7156
@@ -345,9 +345,9 @@ http://124.66.96.69:5105/rtp/239.254.96.167:8142
 http://124.66.96.69:5105/rtp/239.254.96.168:8146
 #EXTINF:-1 tvg-id="中国教育2" tvg-name="中国教育2" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV2.png" group-title="国教频道",中国教育2
 http://60.13.87.102:5105/rtp/239.254.96.168:8146
-#EXTINF:-1 tvg-id="中国教育4" tvg-name="中国教育4" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV4.png" group-title="国教频道",中国教育4
+#EXTINF:-1 tvg-name="中国教育4" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV4.png" group-title="国教频道",中国教育4
 http://124.66.96.69:5105/rtp/239.254.96.169:8148
-#EXTINF:-1 tvg-id="中国教育4" tvg-name="中国教育4" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV4.png" group-title="国教频道",中国教育4
+#EXTINF:-1 tvg-name="中国教育4" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV4.png" group-title="国教频道",中国教育4
 http://60.13.87.102:5105/rtp/239.254.96.169:8148
 #EXTINF:-1 tvg-name="成龙" tvg-logo="https://zzf.new.tg/data/logos/682f1d4d333c.png" group-title="明星频道",成龙
 http://124.66.96.69:5105/rtp/239.254.96.148:8108
@@ -449,13 +449,13 @@ http://60.13.87.102:5105/rtp/239.254.96.108:7848
 http://124.66.96.69:5105/rtp/239.254.96.116:7914
 #EXTINF:-1 tvg-name="海南白沙" group-title="地方频道",海南白沙
 http://60.13.87.102:5105/rtp/239.254.96.116:7914
-#EXTINF:-1 tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
+#EXTINF:-1 tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
 http://124.66.96.69:5105/rtp/239.254.96.185:8162
-#EXTINF:-1 tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
+#EXTINF:-1 tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
 http://124.66.96.69:5105/rtp/239.254.96.19:7136
-#EXTINF:-1 tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
+#EXTINF:-1 tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
 http://60.13.87.102:5105/rtp/239.254.96.185:8162
-#EXTINF:-1 tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
+#EXTINF:-1 tvg-name="海南自贸" tvg-logo="https://zzf.new.tg/data/logos/3a335e2234d7.png" group-title="地方频道",海南自贸
 http://60.13.87.102:5105/rtp/239.254.96.19:7136
 #EXTINF:-1 tvg-name="海南陵水" group-title="地方频道",海南陵水
 http://124.66.96.69:5105/rtp/239.254.96.114:7896
