@@ -83,3 +83,23 @@
     });
   }
 })();
+
+/* ===== 移动端视口补救（2026-11-23）：浏览器按宽视口渲染时强制窄屏布局 ===== */
+(function () {
+  try {
+    function fixVp() {
+      if ((screen.width || 0) <= 540 && (window.innerWidth || 0) > 640) {
+        var m = document.querySelector('meta[name="viewport"]');
+        var c = 'width=430, initial-scale=1, viewport-fit=cover';
+        if (m) { m.setAttribute('content', c); }
+        else {
+          m = document.createElement('meta');
+          m.name = 'viewport'; m.content = c;
+          (document.head || document.documentElement).appendChild(m);
+        }
+      }
+    }
+    fixVp();
+    window.addEventListener('resize', fixVp);
+  } catch (e) {}
+})();
